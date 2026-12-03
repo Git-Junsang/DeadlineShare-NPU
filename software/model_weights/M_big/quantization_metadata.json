@@ -1,0 +1,84 @@
+{
+  "model": "M_big",
+  "dims": [
+    784,
+    2048,
+    512,
+    10
+  ],
+  "input_quantization": "round(p/255*127) = (254*p+255)//510, scale_in = 1/127",
+  "requant": "out = clip((acc + bias) >>> shift), arithmetic shift (floor), no multiplier/rounding, same as RTL quant.v; shift = round(-log2(in_scale*w_scale/out_scale)); ReLU layers 0..127, last layer -128..127",
+  "endianness": "Little-Endian",
+  "alignment_bytes": 32,
+  "memory_map": {
+    "WEIGHT_OFFSETS": {
+      "fc1": "0x00000000",
+      "fc2": "0x00190000",
+      "fc3": "0x00290000"
+    },
+    "BIAS_OFFSETS": {
+      "fc1": "0x002A0000",
+      "fc2": "0x002A2000",
+      "fc3": "0x002A2800"
+    },
+    "IMAGE_QUEUE_OFFSET": "0x00300000 (reserved)"
+  },
+  "weight_bytes_raw": 2659328,
+  "weight_bytes_in_ddr3": 2692096,
+  "ddr3_image_bytes": 2762816,
+  "fp32_test_accuracy": 97.77,
+  "int8_test_accuracy": 97.78,
+  "layers": {
+    "fc1": {
+      "rows": 2048,
+      "in_dim": 784,
+      "row_bytes": 800,
+      "w_row_pad_bytes": 16,
+      "w_bytes": 1638400,
+      "b_count": 2048,
+      "b_bytes": 8192,
+      "b_pad_bytes": 0,
+      "w_offset": 0,
+      "b_offset": 2752512,
+      "w_scale": 0.0025876049451001985,
+      "in_scale": 0.007874015748031496,
+      "out_scale": 0.05758884009413832,
+      "requant_shift": 11,
+      "relu": true
+    },
+    "fc2": {
+      "rows": 512,
+      "in_dim": 2048,
+      "row_bytes": 2048,
+      "w_row_pad_bytes": 0,
+      "w_bytes": 1048576,
+      "b_count": 512,
+      "b_bytes": 2048,
+      "b_pad_bytes": 0,
+      "w_offset": 1638400,
+      "b_offset": 2760704,
+      "w_scale": 0.003150591934759786,
+      "in_scale": 0.05758884009413832,
+      "out_scale": 0.07954005744513565,
+      "requant_shift": 9,
+      "relu": true
+    },
+    "fc3": {
+      "rows": 10,
+      "in_dim": 512,
+      "row_bytes": 512,
+      "w_row_pad_bytes": 0,
+      "w_bytes": 5120,
+      "b_count": 10,
+      "b_bytes": 64,
+      "b_pad_bytes": 24,
+      "w_offset": 2686976,
+      "b_offset": 2762752,
+      "w_scale": 0.001595415350959057,
+      "in_scale": 0.07954005744513565,
+      "out_scale": 0.24562623932605654,
+      "requant_shift": 11,
+      "relu": false
+    }
+  }
+}

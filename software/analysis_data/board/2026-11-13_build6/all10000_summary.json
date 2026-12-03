@@ -1,0 +1,46 @@
+{
+  "source": "BOARD_UART_LIVE",
+  "selected_policy": "FIFO",
+  "configured_max_batch": 16,
+  "experiment_mode": "FIFO_B16",
+  "workload_sha256": "81e0664b02f75ceb3fed3c1ec6113d61a57163d8f93c66546dcf06c309e7ff66",
+  "total_requests": 10000,
+  "completed_count": 10000,
+  "error_count": 0,
+  "timeout_count": 0,
+  "status_counts": {
+    "OK": 10000
+  },
+  "error_rate_pct_all_q": 0.0,
+  "labeled_count": 10000,
+  "label_coverage_pct_all_q": 100.0,
+  "correct_count": 9778,
+  "accuracy_pct_all_q": 97.78,
+  "accuracy_pct_valid_labeled": 97.78,
+  "reference_match_pct_valid": 100.0,
+  "on_time_correct_count": 9778,
+  "on_time_correct_pct_all_q": 97.78,
+  "deadline_evaluable_count": 10000,
+  "deadline_miss_count": 0,
+  "deadline_violation_pct_valid": 0.0,
+  "deadline_failure_pct_all_q": 0.0,
+  "board_latency_mean_us": 1156.221,
+  "board_latency_p99_us": 1212.0,
+  "board_latency_max_us": 1216,
+  "processing_mean_us": 932.398,
+  "queue_wait_mean_us": 223.823,
+  "host_submit_lag_mean_us": 166.604,
+  "host_submit_lag_max_us": 5232,
+  "throughput_completed_images_per_s": 200.035,
+  "images_by_batch_size": {
+    "1": 10000
+  },
+  "observed_batches_by_size": {
+    "1": 10000
+  },
+  "estimated_logical_weight_bytes_per_image_mean": 2659328.0,
+  "estimated_logical_weight_bytes_total_for_success": 26593280000.0,
+  "measured_ddr_weight_bytes": null,
+  "host_arrival_to_receipt_mean_us": null,
+  "metric_note": "board_latency measures arrival-to-board-completion, not arrival-to-PC-receipt; boards and PCs have unsynchronized clocks. weight bytes are theoretical M_big 2659328/B, not measured DDR. Live throughput uses first board arrival to last board completion."
+}

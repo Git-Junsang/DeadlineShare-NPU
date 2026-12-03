@@ -1,0 +1,17 @@
+{
+  "trace_crc32": 703008546,
+  "trace_sha256": "9d53f3b8d270e801332acaf22d053456ebc076f650daef401d6eba25f9812885",
+  "trace_count": 20000,
+  "trace_record_bytes": 32,
+  "trace_ddr_offset": 16777216,
+  "result_ddr_offset": 17825792,
+  "models_mask": 1,
+  "policies": [
+    "fifo_b1",
+    "fifo_b16",
+    "sjf_b16",
+    "edf_dynamic"
+  ],
+  "source_trace": "../runs/replay_wl/poisson_rate1750_seed1_mixed.csv",
+  "hardware_implementation": "PROPOSED_NOT_VERIFIED"
+}

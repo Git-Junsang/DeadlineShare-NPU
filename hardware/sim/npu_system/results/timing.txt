@@ -1,0 +1,37 @@
+# tb_npu_system SET=1 (시간): DDR 모델 2.0 GB/s 가정(RATE 6466, 리프레시 780/26), LAT 20 사이클 — 2026-11-13 xsim, 최종 RTL(어댑터 행 정보 레지스터, abuf 시작 주소 표)
+## N=16
+BATCH B=1 N=16 cycles=134676 (1346.76 us) wbytes=2692096 idma=51 rowwait=88937 status=0000043a
+BATCH B=2 N=16 cycles=134723 (1347.23 us) wbytes=2692096 idma=91 rowwait=45858 status=0000003a
+BATCH B=3 N=16 cycles=134821 (1348.21 us) wbytes=2692096 idma=129 rowwait=4778 status=0000043a
+BATCH B=4 N=16 cycles=172593 (1725.93 us) wbytes=2692096 idma=168 rowwait=39 status=0000003a
+BATCH B=8 N=16 cycles=345125 (3451.25 us) wbytes=2692096 idma=348 rowwait=39 status=0000043a
+BATCH B=16 N=16 cycles=690139 (6901.39 us) wbytes=2692096 idma=658 rowwait=39 status=0000003a
+RESULTS ok=87380 bad=0 skipped=0 class_err=0 wbytes_err=0 batches=6
+SUMMARY tb_npu_system PASS
+## N=4
+BATCH B=1 N=4 cycles=134676 (1346.76 us) wbytes=2692096 idma=51 rowwait=88937 status=0000043a
+BATCH B=2 N=4 cycles=134723 (1347.23 us) wbytes=2692096 idma=91 rowwait=45858 status=0000003a
+BATCH B=3 N=4 cycles=134821 (1348.21 us) wbytes=2692096 idma=129 rowwait=4778 status=0000043a
+BATCH B=4 N=4 cycles=172593 (1725.93 us) wbytes=2692096 idma=168 rowwait=39 status=0000003a
+BATCH B=8 N=4 cycles=345125 (3451.25 us) wbytes=2692096 idma=348 rowwait=39 status=0000043a
+BATCH B=16 N=4 cycles=690139 (6901.39 us) wbytes=2692096 idma=658 rowwait=39 status=0000003a
+RESULTS ok=87380 bad=0 skipped=0 class_err=0 wbytes_err=0 batches=6
+SUMMARY tb_npu_system PASS
+## N=3
+BATCH B=1 N=3 cycles=134676 (1346.76 us) wbytes=2692096 idma=51 rowwait=88937 status=0000043a
+BATCH B=2 N=3 cycles=134730 (1347.30 us) wbytes=2692096 idma=91 rowwait=45864 status=0000003a
+BATCH B=3 N=3 cycles=134843 (1348.43 us) wbytes=2692096 idma=129 rowwait=4798 status=0000043a
+BATCH B=4 N=3 cycles=172593 (1725.93 us) wbytes=2692096 idma=168 rowwait=39 status=0000003a
+BATCH B=8 N=3 cycles=345125 (3451.25 us) wbytes=2692096 idma=348 rowwait=39 status=0000043a
+BATCH B=16 N=3 cycles=690139 (6901.39 us) wbytes=2692096 idma=658 rowwait=39 status=0000003a
+RESULTS ok=87380 bad=0 skipped=0 class_err=0 wbytes_err=0 batches=6
+SUMMARY tb_npu_system PASS
+## N=2
+BATCH B=1 N=2 cycles=134703 (1347.03 us) wbytes=2692096 idma=51 rowwait=88963 status=0000043a
+BATCH B=2 N=2 cycles=136775 (1367.75 us) wbytes=2692096 idma=91 rowwait=47907 status=0000003a
+BATCH B=3 N=2 cycles=153034 (1530.34 us) wbytes=2692096 idma=129 rowwait=22043 status=0000043a
+BATCH B=4 N=2 cycles=177602 (1776.02 us) wbytes=2692096 idma=168 rowwait=4308 status=0000003a
+BATCH B=8 N=2 cycles=345125 (3451.25 us) wbytes=2692096 idma=348 rowwait=39 status=0000043a
+BATCH B=16 N=2 cycles=690139 (6901.39 us) wbytes=2692096 idma=658 rowwait=39 status=0000003a
+RESULTS ok=87380 bad=0 skipped=0 class_err=0 wbytes_err=0 batches=6
+SUMMARY tb_npu_system PASS

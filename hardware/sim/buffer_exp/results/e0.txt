@@ -1,0 +1,10 @@
+E0 rows=64 tiles=13 B=1 cycles=4226 fires=832 cyc_per_fire=5.079 cyc_per_row=66.03 expected_per_row=66
+E0 rows=64 tiles=13 B=2 cycles=6722 fires=1664 cyc_per_fire=4.040 cyc_per_row=105.03 expected_per_row=105
+E0 rows=64 tiles=13 B=4 cycles=11714 fires=3328 cyc_per_fire=3.520 cyc_per_row=183.03 expected_per_row=183
+E0 rows=64 tiles=13 B=8 cycles=21698 fires=6656 cyc_per_fire=3.260 cyc_per_row=339.03 expected_per_row=339
+E0 rows=64 tiles=13 B=16 cycles=41666 fires=13312 cyc_per_fire=3.130 cyc_per_row=651.03 expected_per_row=651
+E0 rows=64 tiles=32 B=1 cycles=10306 fires=2048 cyc_per_fire=5.032 cyc_per_row=161.03 expected_per_row=161
+E0 rows=64 tiles=32 B=2 cycles=16450 fires=4096 cyc_per_fire=4.016 cyc_per_row=257.03 expected_per_row=257
+E0 rows=64 tiles=32 B=4 cycles=28738 fires=8192 cyc_per_fire=3.508 cyc_per_row=449.03 expected_per_row=449
+E0 rows=64 tiles=32 B=8 cycles=53314 fires=16384 cyc_per_fire=3.254 cyc_per_row=833.03 expected_per_row=833
+E0 rows=64 tiles=32 B=16 cycles=102466 fires=32768 cyc_per_fire=3.127 cyc_per_row=1601.03 expected_per_row=1601

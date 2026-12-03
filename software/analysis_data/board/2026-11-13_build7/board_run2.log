@@ -1,0 +1,50 @@
+== build:       0.565        0.000                      0                97280        0.019        0.000                      0                97277        0.000        0.000                       0                 30748  
+# puts "INFO: programmed $bit"
+INFO: programmed /home/junsang/dsnpu_run/system.bit
+== preload Fri Nov 13 06:31:56 AM UTC 2026
+[READY] Board confirmed both regions and layer configuration; 282.5 s. Manifest: ../preload_512b.json
+firmware 0x00010000, NPU ready=1, slots N=16, init error=0
+== live3000 Fri Nov 13 06:36:39 AM UTC 2026
+[BOARD STATISTICS] q=3000 accuracy_all_q=97.7% deadline_miss_valid=0.0% error_all_q=0.0% board_latency_mean=944.395 us p99=947.0 us
+Saved 3000 result(s) to ../runs/live3000_results.csv and run summary to ../runs/live3000_summary.json
+== replay poisson_rate1750_seed1_fixed Fri Nov 13 06:36:54 AM UTC 2026
+[trace] DDR ACK: 640,000 / 640,000 bytes
+[fifo_b1] completed 20000 results; deadline miss=99.94%, arrival fidelity=VALID
+[fifo_b16] completed 20000 results; deadline miss=3.775%, arrival fidelity=VALID
+[sjf_b16] completed 20000 results; deadline miss=3.79%, arrival fidelity=VALID
+[edf_dynamic] completed 20000 results; deadline miss=1.335%, arrival fidelity=VALID
+  "comparison_valid": true,
+== replay poisson_rate1750_seed1_mixed Fri Nov 13 06:43:32 AM UTC 2026
+[trace] DDR ACK: 640,000 / 640,000 bytes
+[fifo_b1] completed 20000 results; deadline miss=99.94%, arrival fidelity=VALID
+[fifo_b16] completed 20000 results; deadline miss=11.355%, arrival fidelity=VALID
+[sjf_b16] completed 20000 results; deadline miss=11.32%, arrival fidelity=VALID
+[edf_dynamic] completed 20000 results; deadline miss=3.18%, arrival fidelity=VALID
+  "comparison_valid": true,
+== replay bursty_rate1750_seed1_fixed Fri Nov 13 06:50:11 AM UTC 2026
+[trace] DDR ACK: 640,000 / 640,000 bytes
+[fifo_b1] completed 20000 results; deadline miss=99.97%, arrival fidelity=VALID
+[fifo_b16] completed 20000 results; deadline miss=87.9%, arrival fidelity=VALID
+[sjf_b16] completed 20000 results; deadline miss=87.89%, arrival fidelity=VALID
+[edf_dynamic] completed 20000 results; deadline miss=84.89%, arrival fidelity=VALID
+  "comparison_valid": true,
+== replay bursty_rate1750_seed1_mixed Fri Nov 13 06:56:48 AM UTC 2026
+[trace] DDR ACK: 640,000 / 640,000 bytes
+[fifo_b1] completed 20000 results; deadline miss=99.965%, arrival fidelity=VALID
+[fifo_b16] completed 20000 results; deadline miss=87.985%, arrival fidelity=VALID
+[sjf_b16] completed 20000 results; deadline miss=87.995%, arrival fidelity=VALID
+[edf_dynamic] completed 20000 results; deadline miss=87.37%, arrival fidelity=INVALID
+  "comparison_valid": false,
+15       6487      646859
+16       6919      689946
+last_batch_weight_bytes: 2692096
+decision_max_us: 101
+decision_mean_us: 13
+replay_inject_late_max_us: 102
+rx_crc_errors: 0
+rx_drops: 0
+rx_bad_header: 0
+batches_run: 153264
+npu_status: 58
+mode: 4
+== done Fri Nov 13 07:03:27 AM UTC 2026

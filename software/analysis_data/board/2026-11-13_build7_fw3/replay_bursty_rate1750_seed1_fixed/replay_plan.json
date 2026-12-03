@@ -1,0 +1,17 @@
+{
+  "trace_crc32": 2790141041,
+  "trace_sha256": "bc66831abf06687c64426b57d47400edeae35db242bc57fea7d6576026d4bde4",
+  "trace_count": 20000,
+  "trace_record_bytes": 32,
+  "trace_ddr_offset": 16777216,
+  "result_ddr_offset": 17825792,
+  "models_mask": 1,
+  "policies": [
+    "fifo_b1",
+    "fifo_b16",
+    "sjf_b16",
+    "edf_dynamic"
+  ],
+  "source_trace": "../runs/replay_wl/bursty_rate1750_seed1_fixed.csv",
+  "hardware_implementation": "PROPOSED_NOT_VERIFIED"
+}

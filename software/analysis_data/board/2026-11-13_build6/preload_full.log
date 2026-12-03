@@ -1,0 +1,14 @@
+Model: 2,762,816 B, DDR +0x0, CRC32=830dacd5
+Images: 7,840,000 B (10,000), DDR +0x00300000, CRC32=34e3b684
+[model] DDR ACK: 1,050,624 / 2,762,816 bytes
+[model] DDR ACK: 2,101,248 / 2,762,816 bytes
+[model] DDR ACK: 2,762,816 / 2,762,816 bytes
+[images] DDR ACK: 1,050,624 / 7,840,000 bytes
+[images] DDR ACK: 2,101,248 / 7,840,000 bytes
+[images] DDR ACK: 3,151,872 / 7,840,000 bytes
+[images] DDR ACK: 4,202,496 / 7,840,000 bytes
+[images] DDR ACK: 5,253,120 / 7,840,000 bytes
+[images] DDR ACK: 6,303,744 / 7,840,000 bytes
+[images] DDR ACK: 7,354,368 / 7,840,000 bytes
+[images] DDR ACK: 7,840,000 / 7,840,000 bytes
+[READY] Board confirmed both regions and layer configuration; 946.6 s. Manifest: ../preload_full.json

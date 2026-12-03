@@ -1,0 +1,25 @@
+{
+  "source": "BOARD_TIMED_REPLAY",
+  "policy": "fifo_b1",
+  "request_count": 20000,
+  "correct_count": 19545,
+  "accuracy_pct_all": 97.725,
+  "deadline_miss_count": 19993,
+  "deadline_miss_pct_valid": 99.965,
+  "deadline_failure_pct_all": 99.965,
+  "error_count": 0,
+  "error_pct_all": 0.0,
+  "latency_mean_us": 3784943.548,
+  "latency_p99_us": 7488547,
+  "processing_mean_us": 934.921,
+  "queue_wait_mean_us": 3784008.627,
+  "observed_B_distribution": {
+    "1": 20000
+  },
+  "throughput_per_s": 1053.81,
+  "measured_weight_ddr_bytes": 53841920000,
+  "measured_weight_bytes_per_image": 2692096.0,
+  "max_arrival_error_us": 38,
+  "arrival_fidelity": "VALID",
+  "trace_sha256": "64141c4fc95d327178136ac7a747469657bad599d370be675c5642aa99db9f7f"
+}

@@ -1,0 +1,9 @@
+# tb_npu_system SET=0 (기능): N=16, DDR 모델 1 beat/cycle, LAT 20 — 2026-11-12 xsim, 타이밍 수정 후 최종 RTL
+BATCH B=1 N=16 cycles=84195 (841.95 us) wbytes=2692096 idma=49 rowwait=38460 status=0000043a
+BATCH B=2 N=16 cycles=86310 (863.10 us) wbytes=2692096 idma=75 rowwait=25 status=0000003a
+BATCH B=3 N=16 cycles=129423 (1294.23 us) wbytes=2692096 idma=101 rowwait=24 status=0000043a
+BATCH B=5 N=16 cycles=215651 (2156.51 us) wbytes=2692096 idma=152 rowwait=25 status=0000003a
+BATCH B=16 N=16 cycles=689898 (6898.98 us) wbytes=2692096 idma=432 rowwait=24 status=0000043a
+STATUS 0000043a  ddr beats=421637 errors=0 max_queue=16
+RESULTS ok=69390 bad=0 skipped=0 class_err=0 wbytes_err=0 batches=5
+SUMMARY tb_npu_system PASS

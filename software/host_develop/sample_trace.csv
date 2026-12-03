@@ -1,0 +1,4 @@
+request_id,image_id,arrival_us,deadline_us,actual_digit,golden_class
+100,0,0,5000,2,
+101,1,500,1000,1,
+102,2,3500,500,9,

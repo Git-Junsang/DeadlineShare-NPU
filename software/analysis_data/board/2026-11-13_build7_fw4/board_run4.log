@@ -1,0 +1,46 @@
+# puts "INFO: programmed $bit"
+INFO: programmed /home/junsang/dsnpu_run/system_fw4.bit
+== preload Fri Nov 13 07:38:18 AM UTC 2026
+[READY] Board confirmed both regions and layer configuration; 282.6 s. Manifest: ../preload_512d.json
+firmware 0x00010000, NPU ready=1, slots N=16, init error=0
+== replay poisson_rate1750_seed1_fixed Fri Nov 13 07:43:00 AM UTC 2026
+[trace] DDR ACK: 640,000 / 640,000 bytes
+[fifo_b1] completed 20000 results; deadline miss=99.94%, arrival fidelity=VALID
+[fifo_b16] completed 20000 results; deadline miss=2.975%, arrival fidelity=VALID
+[sjf_b16] completed 20000 results; deadline miss=3.04%, arrival fidelity=VALID
+[edf_dynamic] completed 20000 results; deadline miss=0.935%, arrival fidelity=VALID
+  "comparison_valid": true,
+== replay poisson_rate1750_seed1_mixed Fri Nov 13 07:49:38 AM UTC 2026
+[trace] DDR ACK: 640,000 / 640,000 bytes
+[fifo_b1] completed 20000 results; deadline miss=99.94%, arrival fidelity=VALID
+[fifo_b16] completed 20000 results; deadline miss=10.7%, arrival fidelity=VALID
+[sjf_b16] completed 20000 results; deadline miss=10.725%, arrival fidelity=VALID
+[edf_dynamic] completed 20000 results; deadline miss=2.77%, arrival fidelity=VALID
+  "comparison_valid": true,
+== replay bursty_rate1750_seed1_fixed Fri Nov 13 07:56:17 AM UTC 2026
+[trace] DDR ACK: 640,000 / 640,000 bytes
+[fifo_b1] completed 20000 results; deadline miss=99.97%, arrival fidelity=VALID
+[fifo_b16] completed 20000 results; deadline miss=87.595%, arrival fidelity=VALID
+[sjf_b16] completed 20000 results; deadline miss=87.585%, arrival fidelity=VALID
+[edf_dynamic] completed 20000 results; deadline miss=84.31%, arrival fidelity=VALID
+  "comparison_valid": true,
+== replay bursty_rate1750_seed1_mixed Fri Nov 13 08:02:54 AM UTC 2026
+[trace] DDR ACK: 640,000 / 640,000 bytes
+[fifo_b1] completed 20000 results; deadline miss=99.965%, arrival fidelity=VALID
+[fifo_b16] completed 20000 results; deadline miss=87.61%, arrival fidelity=VALID
+[sjf_b16] completed 20000 results; deadline miss=87.61%, arrival fidelity=VALID
+[edf_dynamic] completed 20000 results; deadline miss=86.585%, arrival fidelity=VALID
+  "comparison_valid": true,
+15       6488      646826
+16       6921      689979
+last_batch_weight_bytes: 2692096
+decision_max_us: 60
+decision_mean_us: 6
+replay_inject_late_max_us: 84
+rx_crc_errors: 0
+rx_drops: 0
+rx_bad_header: 0
+batches_run: 151525
+npu_status: 1082
+mode: 4
+== done Fri Nov 13 08:09:32 AM UTC 2026

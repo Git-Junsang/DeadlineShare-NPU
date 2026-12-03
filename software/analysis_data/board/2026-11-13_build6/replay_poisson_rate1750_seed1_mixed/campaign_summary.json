@@ -1,0 +1,9 @@
+{
+  "mode": "BOARD_TIMED_REPLAY",
+  "board_runs": 4,
+  "trace_count": 20000,
+  "trace_sha256": "745a4d5649dfcab6f203dbe3c399333a9cee3b29fbf566aaad42d0e2a876f22d",
+  "comparison_valid": false,
+  "max_cross_policy_arrival_spread_us": 142,
+  "note": "No comparisons are exported unless all board arrivals and results pass."
+}

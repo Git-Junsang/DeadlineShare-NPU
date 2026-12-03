@@ -1,0 +1,46 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{xetexko}
+\setmainfont{Pretendard}\setmainhangulfont{Pretendard}
+\setmonofont{DejaVu Sans Mono}[Scale=0.9]
+\usetikzlibrary{positioning,arrows.meta,patterns,fit}
+\begin{document}
+\begin{tikzpicture}[
+  font=\small, >={Latex[length=2mm]},
+  blk/.style={draw, thick, align=center, minimum height=12mm, inner sep=3pt},
+  plan/.style={blk, dashed},
+  ext/.style={blk, pattern=north east lines, pattern color=black!55},
+  lbl/.style={font=\footnotesize, inner sep=1pt, fill=white},
+  arr/.style={->, thick},
+]
+% 제어 경로 (위)
+\node[plan, minimum width=24mm] (host) at (0,2.9) {Host PC\\[-1pt]{\footnotesize Python}};
+\node[plan, minimum width=40mm] (fw) at (5.4,2.9) {MicroBlaze 펌웨어\\[-1pt]{\footnotesize 요청 큐 · 데드라인 · B 결정}};
+\node[plan, minimum width=30mm] (fsm) at (11.3,2.9) {CSR · 제어 FSM\\[-1pt]{\footnotesize descriptor 실행}};
+% 데이터 경로 (아래)
+\node[ext, minimum width=16mm] (ddr) at (0,0) {\colorbox{white}{DDR3}};
+\node[plan, minimum width=14mm] (mig) at (2.5,0) {MIG};
+\node[plan, minimum width=22mm] (wdma) at (5.4,0) {weight\\[-1pt]DMA/AGU};
+\node[blk, minimum width=26mm] (wbuf) at (9.1,0) {weight ring buffer\\[-1pt]{\footnotesize 2 KiB × 16 slot}\\[-1pt]{\footnotesize + bias table}};
+\node[blk, minimum width=30mm] (eng) at (13.3,0) {연산부\\[-1pt]{\footnotesize mac · quant · argmax10}};
+\node[blk, minimum width=18mm] (abuf) at (17.0,0) {activation\\[-1pt]buffer};
+\node[plan, minimum width=22mm] (idma) at (5.4,-1.7) {input DMA};
+% 연결
+\draw[thick] (host) -- node[lbl, above=1pt]{UART} (fw);
+\draw[arr] (fw) -- node[lbl, above=1pt]{descriptor} (fsm);
+\draw[thick, <->] (ddr) -- (mig);
+\draw[arr] (mig) -- node[lbl, above=1pt]{\footnotesize 256-bit} (wdma);
+\draw[arr] (wdma) -- node[lbl, above=1pt]{행 채움} (wbuf);
+\draw[arr] (wbuf) -- node[lbl, above=1pt]{tile 64 B} (eng);
+\draw[thick, <->] (eng) -- (abuf);
+\draw[arr] (mig.south) |- (idma.west);
+\draw[arr] (idma.east) -| node[lbl, pos=0.25, above=1pt]{다음 batch 입력} (abuf.south);
+\draw[arr] (fsm.south) -- ++(0,-0.6) -| node[lbl, pos=0.25, above=1pt]{batch 시작} (wdma.north);
+\draw[arr] (fsm.south) -- ++(0,-0.6) -| node[lbl, pos=0.75, right=1pt]{layer 명령} (eng.north);
+% 범례
+\begin{scope}[shift={(0.2,-2.95)}, font=\footnotesize]
+  \draw[thick] (0,0) rectangle (0.6,0.32); \node[right] at (0.7,0.16) {구현·검증 완료};
+  \draw[thick, dashed] (3.4,0) rectangle (4.0,0.32); \node[right] at (4.1,0.16) {미구현(계획)};
+  \draw[thick, pattern=north east lines, pattern color=black!55] (5.9,0) rectangle (6.5,0.32); \node[right] at (6.6,0.16) {off-chip};
+\end{scope}
+\end{tikzpicture}
+\end{document}

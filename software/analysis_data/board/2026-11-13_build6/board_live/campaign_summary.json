@@ -1,0 +1,8 @@
+{
+  "mode": "BOARD_UART_LIVE",
+  "scenarios": 12,
+  "board_runs": 48,
+  "comparable_cases": 60,
+  "invalid_runs": 0,
+  "note": "Only VALID repeated board runs enter aggregate.csv and paired_differences.csv. SET_POLICY now sends policy+max_batch; firmware must enforce the cap. Multi-model requests remain unsupported."
+}

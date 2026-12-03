@@ -1,0 +1,19 @@
+# run_netlist.sh (합성한 npu_top 게이트 수준 넷리스트, SET=2) — 2026-11-13 xsim
+## 최종 RTL (abuf generate 상수 표 + 직접 색인, 어댑터 행 정보 레지스터)
+BATCH B=1 N=16 cycles=84196 (841.96 us) wbytes=2692096 idma=50 rowwait=38460 status=0000043a
+BATCH B=5 N=16 cycles=215652 (2156.52 us) wbytes=2692096 idma=152 rowwait=26 status=0000003a
+STATUS 0000003a  ddr beats=168728 errors=0 max_queue=16
+RESULTS ok=6 bad=0 skipped=0 class_err=0 wbytes_err=0 batches=2
+SUMMARY tb_npu_system PASS
+
+## 결함 판 abuf (함수 안에서 initial 표를 읽음; 합성 경고 Synth 8-3848 'Net p_1_out ... does not have driver')
+ERROR class img 1: reg 80000004, golden class 2 logit 68
+BATCH B=1 N=16 cycles=84195 (841.95 us) wbytes=2692096 idma=50 rowwait=38459 status=0000043a
+ERROR class img 99: reg 8000f509, golden class 9 logit 63
+ERROR class img 50: reg 80000409, golden class 6 logit 54
+ERROR class img 7: reg 80000804, golden class 9 logit 43
+ERROR class img 7: reg 80000804, golden class 9 logit 43
+ERROR class img 98: reg 80000409, golden class 6 logit 55
+BATCH B=5 N=16 cycles=215651 (2156.51 us) wbytes=2692096 idma=152 rowwait=25 status=0000003a
+RESULTS ok=6 bad=0 skipped=0 class_err=6 wbytes_err=0 batches=2
+SUMMARY tb_npu_system FAIL

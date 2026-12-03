@@ -1,0 +1,9 @@
+m1_bias_lane     검출 | 바이어스 lane 선택 오류 | SUMMARY rows=2100 words=36377 errors=2037 -> FAIL
+m2_fill_addr     검출 | 채움 주소 오류 | SUMMARY rows=2100 words=36377 errors=1684 -> FAIL
+m3_ready_nobias  검출 | ready가 바이어스를 기다리지 않음 | SUMMARY rows=2100 words=36377 errors=1 -> FAIL
+m4_csr_busy      검출 | 바쁠 때 CSR 반영 | SUMMARY rows=2098 words=36368 errors=241886 -> FAIL
+m5_h2_addr       검출 | H2를 H1 영역에 씀 | SUMMARY reads=2538 result_writes=120790 loads=611 load_waits=1476 errors=51 -> FAIL
+m6_ld_prio       검출 | 적재가 결과 쓰기에 양보하지 않음 | SUMMARY reads=2538 result_writes=120790 loads=611 load_waits=1476 errors=120790 -> FAIL
+m7_logit_addr    검출 | 로짓 위치 오류 | SUMMARY reads=2538 result_writes=120790 loads=611 load_waits=1476 errors=125 -> FAIL
+m8_pipe_first    검출 | 파이프라인 MAC이 행 첫 타일에서 누산기를 비우지 않음 | SUMMARY results orig=3306 pipe3=3306 errors=3306 -> FAIL
+검출 8/8

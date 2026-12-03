@@ -1,0 +1,5 @@
+policy,q,deadline_miss_pct_valid,deadline_failure_pct_all,mean_latency_us,p99_latency_us,weight_ddr_bytes_per_image,miss_delta_vs_fifo_b16_pp
+fifo_b1,20000,99.97,99.97,3797917.244,7517655,2692096.0,12.07
+fifo_b16,20000,87.9,87.9,23550.928,50924,364644.403,0.0
+sjf_b16,20000,87.89,87.89,23548.998,50997,364779.008,-0.01
+edf_dynamic,20000,84.89,84.89,23566.137,51866,400583.885,-3.01

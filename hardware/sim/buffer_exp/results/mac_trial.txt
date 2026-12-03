@@ -1,0 +1,1 @@
+[mac_trial] SUMMARY results orig=3306 pipe3=3306 errors=0 -> PASS

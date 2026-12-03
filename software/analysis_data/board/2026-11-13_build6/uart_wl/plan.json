@@ -1,0 +1,163 @@
+{
+  "format": "host-uart-v4-workload-plan-1",
+  "images_file": "images.bin",
+  "image_count": 10000,
+  "count_per_run": 200,
+  "burst_period_us": 100000,
+  "burst_duty": 0.2,
+  "min_gap_us": 3000,
+  "burst_rate_multiplier": 4.0,
+  "quiet_rate_multiplier": 0.24999999999999994,
+  "fixed_deadline_us": 5000,
+  "mixed_deadlines_us": [
+    2500,
+    5000,
+    8000
+  ],
+  "scenarios": [
+    {
+      "pattern": "poisson",
+      "target_rate_per_s": 25.0,
+      "seed": 1,
+      "deadline_mode": "fixed",
+      "trace": "poisson_rate25_seed1_fixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 23.567,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 3,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "poisson",
+      "target_rate_per_s": 25.0,
+      "seed": 1,
+      "deadline_mode": "mixed",
+      "trace": "poisson_rate25_seed1_mixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 23.567,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 3,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "poisson",
+      "target_rate_per_s": 75.0,
+      "seed": 1,
+      "deadline_mode": "fixed",
+      "trace": "poisson_rate75_seed1_fixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 75.6,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "poisson",
+      "target_rate_per_s": 75.0,
+      "seed": 1,
+      "deadline_mode": "mixed",
+      "trace": "poisson_rate75_seed1_mixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 75.6,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "poisson",
+      "target_rate_per_s": 150.0,
+      "seed": 1,
+      "deadline_mode": "fixed",
+      "trace": "poisson_rate150_seed1_fixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 133.522,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "poisson",
+      "target_rate_per_s": 150.0,
+      "seed": 1,
+      "deadline_mode": "mixed",
+      "trace": "poisson_rate150_seed1_mixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 133.522,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "bursty",
+      "target_rate_per_s": 25.0,
+      "seed": 1,
+      "deadline_mode": "fixed",
+      "trace": "bursty_rate25_seed1_fixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 27.189,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "bursty",
+      "target_rate_per_s": 25.0,
+      "seed": 1,
+      "deadline_mode": "mixed",
+      "trace": "bursty_rate25_seed1_mixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 27.189,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "bursty",
+      "target_rate_per_s": 75.0,
+      "seed": 1,
+      "deadline_mode": "fixed",
+      "trace": "bursty_rate75_seed1_fixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 76.177,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "bursty",
+      "target_rate_per_s": 75.0,
+      "seed": 1,
+      "deadline_mode": "mixed",
+      "trace": "bursty_rate75_seed1_mixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 76.177,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "bursty",
+      "target_rate_per_s": 150.0,
+      "seed": 1,
+      "deadline_mode": "fixed",
+      "trace": "bursty_rate150_seed1_fixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 152.315,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    },
+    {
+      "pattern": "bursty",
+      "target_rate_per_s": 150.0,
+      "seed": 1,
+      "deadline_mode": "mixed",
+      "trace": "bursty_rate150_seed1_mixed.csv",
+      "request_count": 200,
+      "realized_planned_rate_per_s": 152.315,
+      "planned_peak_1ms": 1,
+      "planned_peak_10ms": 4,
+      "planned_min_gap_us": 3000
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "model": "M_big",
+  "dims": [
+    784,
+    2048,
+    512,
+    10
+  ],
+  "dataset": "MNIST (torchvision)",
+  "n_train": 54000,
+  "n_val": 6000,
+  "n_test": 10000,
+  "settings": {
+    "seed": 42,
+    "max_epochs": 100,
+    "batch_size": 128,
+    "lr": 0.001,
+    "optimizer": "Adam",
+    "loss": "CrossEntropyLoss",
+    "early_stopping": {
+      "monitor": "val_loss",
+      "patience": 5,
+      "min_delta": 0
+    }
+  },
+  "best_epoch": 4,
+  "stopped_epoch": 9,
+  "train_loss": 0.020664287455104017,
+  "train_acc": 99.30925925925926,
+  "val_loss": 0.07386206711332004,
+  "val_acc": 97.93333333333334,
+  "test_loss": 0.06872234856709838,
+  "test_acc": 97.77,
+  "train_test_acc_gap": 1.5392592592592678,
+  "weight_file": "m_big_fp32_state_dict.pt"
+}

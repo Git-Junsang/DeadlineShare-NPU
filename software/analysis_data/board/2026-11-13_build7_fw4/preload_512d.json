@@ -1,0 +1,15 @@
+{
+  "protocol_version": 4,
+  "ready_confirmed": true,
+  "model_size": 2762816,
+  "model_crc32": 2198711509,
+  "model_sha256": "53eb1046a30c054808c47afbf92edbe7484bf3dbafe48362a4468df6f25509d1",
+  "model_ddr_offset": 0,
+  "config_crc32": 1357864996,
+  "images_size": 401408,
+  "images_crc32": 2642088136,
+  "images_sha256": "92650d068315ecbba71141e84efbd50eef4a8be09ec4fab31197a0e999032c54",
+  "images_ddr_offset": 3145728,
+  "image_count": 512,
+  "image_stride": 784
+}

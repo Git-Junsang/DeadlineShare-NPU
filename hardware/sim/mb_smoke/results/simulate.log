@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+Block Memory Generator module tb_mb_smoke.dut.system_i.ddr_bram.inst.native_mem_mapped_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+Block Memory Generator module tb_mb_smoke.dut.system_i.lmb_bram.inst.native_mem_mapped_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+tb_mb_smoke: BAUD 230400 (divider 27, bit 4320.0 ns)
+ok INFO: firmware 00010000, NPU ready 0, slots 16
+ok ACK 09 status 3 detail 00000000
+ok ACK 06 status 0 detail 00000000
+ok ACK 07 status 0 detail 00000040
+ok ACK 08 status 0 detail cbd9ecf0
+ok ACK 55 status 7 detail 00000000
+SUMMARY tb_mb_smoke PASS (errors 0)
+$finish called at time : 23375555 ns : File "/tmp/claude-0/-mnt-nas-data-2026-CAU-0--2--------project-DeadlineShare-NPU/128640e4-7071-415f-a5a0-cb8f96875b7c/scratchpad/mbsim/run/in/tb_mb_smoke.v" Line 167

@@ -1,0 +1,54 @@
+# 보고서, 발표 자료, 논문, 매뉴얼 (README와 기술문서가 쓰는 그림은 올린다)
+/documents/reports/*
+!/documents/reports/figures/
+/documents/presentation/
+/documents/papers/
+/documents/manual/
+
+# MNIST 원본 (학습·데이터 생성 스크립트가 내려받는다)
+/data/
+/software/data/MNIST-dataset/
+/software/data/MNIST/
+/software/data/dataset/
+/software/model_develop/data/
+
+# 로그 (보드 실측 로그와 실험 06이 인용한 로그는 올린다)
+*.log
+!/software/analysis_data/board/**/*.log
+!/hardware/sim/mb_smoke/results/simulate.log
+
+# 빌드, 시뮬레이션
+build/
+build_unit/
+xsim.dir/
+.Xil/
+*.jou
+*.pb
+*.wdb
+*.vcd
+*.str
+*.backup.*
+
+# Host 실행 결과
+/software/host_develop/demo_out/
+/software/host_develop/preload_manifest.json
+/software/host_develop/results.csv
+/software/host_develop/comparison.csv
+/software/host_develop/board_runs/
+/software/host_develop/replay_run/
+
+# Python, LaTeX
+__pycache__/
+*.py[cod]
+.venv/
+*.aux
+
+# OS, 편집기
+.DS_Store
+._*
+@eaDir/
+Thumbs.db
+.vscode/
+
+# 작업 지침
+/CLAUDE.md

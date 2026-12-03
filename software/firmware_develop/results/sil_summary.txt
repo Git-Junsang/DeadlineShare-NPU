@@ -1,0 +1,17 @@
+# SIL 시험 (run_sil.py, 전체 규모) — 2026-11-12. NPU는 C 모델(RTL 시뮬레이션 배치 시간), UART는 pty.
+# 보드 측정값이 아니다. 펌웨어 논리와 Host 규약의 연결을 확인한 기록이다.
+preload: 1.2 s (pty, 10,602,816 B)
+board_info T_exec_us B1..16: 1357 1356 1356 1735 2167 2598 3029 3461 3892 4323 4754 5186 5617 6048 6480 6911
+
+## 실시간 (host_demo uart-live, poisson 300 req/s, mixed D 2.5/5/8 ms, 400건)
+fifo_b1   q=400 errors=0 acc=97.0% sw_match=100.0% miss=7.0% p99=7408.0us batches={'1': 400}
+fifo_b16  q=400 errors=0 acc=97.0% sw_match=100.0% miss=1.25% p99=2649.0us batches={'1': 348, '2': 20, '3': 4}
+sjf_b16   q=400 errors=0 acc=97.0% sw_match=100.0% miss=1.25% p99=2635.0us batches={'1': 346, '2': 21, '3': 4}
+edf_b16   q=400 errors=0 acc=97.0% sw_match=100.0% miss=1.25% p99=2632.0us batches={'1': 346, '2': 21, '3': 4}
+
+## 재생 (host_replay, poisson 1750 req/s, fixed D 5 ms, 20,000건)
+fifo_b1     errors=0 acc=97.885% miss=99.97% p99=15210354us wbytes/img=2692096.0 max_arrival_err=12us fidelity=VALID
+fifo_b16    errors=0 acc=97.885% miss=4.08% p99=6840us wbytes/img=959193.805 max_arrival_err=1015us fidelity=INVALID
+sjf_b16     errors=0 acc=97.885% miss=4.025% p99=6816us wbytes/img=959597.619 max_arrival_err=9us fidelity=VALID
+edf_dynamic errors=0 acc=97.885% miss=1.28% p99=5478us wbytes/img=981672.806 max_arrival_err=2us fidelity=VALID
+fifo_b16 INVALID: 1.70 s 부근 요청 3건이 최대 1,015 us 늦게 투입됨(Linux 프로세스 지연). 다른 정책은 최대 2~12 us.

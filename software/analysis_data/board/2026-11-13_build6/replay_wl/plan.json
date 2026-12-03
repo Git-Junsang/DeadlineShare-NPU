@@ -1,0 +1,67 @@
+{
+  "format": "host-uart-v4-workload-plan-1",
+  "images_file": "images.bin",
+  "image_count": 10000,
+  "count_per_run": 20000,
+  "burst_period_us": 100000,
+  "burst_duty": 0.2,
+  "min_gap_us": 0,
+  "burst_rate_multiplier": 4.0,
+  "quiet_rate_multiplier": 0.24999999999999994,
+  "fixed_deadline_us": 5000,
+  "mixed_deadlines_us": [
+    2500,
+    5000,
+    8000
+  ],
+  "scenarios": [
+    {
+      "pattern": "poisson",
+      "target_rate_per_s": 1750.0,
+      "seed": 1,
+      "deadline_mode": "fixed",
+      "trace": "poisson_rate1750_seed1_fixed.csv",
+      "request_count": 20000,
+      "realized_planned_rate_per_s": 1729.001,
+      "planned_peak_1ms": 10,
+      "planned_peak_10ms": 38,
+      "planned_min_gap_us": 0
+    },
+    {
+      "pattern": "poisson",
+      "target_rate_per_s": 1750.0,
+      "seed": 1,
+      "deadline_mode": "mixed",
+      "trace": "poisson_rate1750_seed1_mixed.csv",
+      "request_count": 20000,
+      "realized_planned_rate_per_s": 1729.001,
+      "planned_peak_1ms": 10,
+      "planned_peak_10ms": 38,
+      "planned_min_gap_us": 0
+    },
+    {
+      "pattern": "bursty",
+      "target_rate_per_s": 1750.0,
+      "seed": 1,
+      "deadline_mode": "fixed",
+      "trace": "bursty_rate1750_seed1_fixed.csv",
+      "request_count": 20000,
+      "realized_planned_rate_per_s": 1752.893,
+      "planned_peak_1ms": 18,
+      "planned_peak_10ms": 95,
+      "planned_min_gap_us": 0
+    },
+    {
+      "pattern": "bursty",
+      "target_rate_per_s": 1750.0,
+      "seed": 1,
+      "deadline_mode": "mixed",
+      "trace": "bursty_rate1750_seed1_mixed.csv",
+      "request_count": 20000,
+      "realized_planned_rate_per_s": 1752.893,
+      "planned_peak_1ms": 18,
+      "planned_peak_10ms": 95,
+      "planned_min_gap_us": 0
+    }
+  ]
+}
